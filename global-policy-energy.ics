@@ -1,0 +1,697 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FiveMedian Global Policy and Energy Critical//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global Policy & Energy - Critical
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:20260611-ecb-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260611T121500Z
+DTEND:20260611T124500Z
+SUMMARY:ECB Monetary Policy Decision
+DESCRIPTION:European Central Bank monetary-policy decision. Focus: policy
+  rates\, balance-sheet guidance\, inflation outlook\, and euro-area grow
+ th.
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260611-ecb-press-conference@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260611T124500Z
+DTEND:20260611T134500Z
+SUMMARY:ECB Press Conference
+DESCRIPTION:ECB President's press conference following the monetary-polic
+ y decision.
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260723-ecb-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260723T121500Z
+DTEND:20260723T124500Z
+SUMMARY:ECB Monetary Policy Decision
+DESCRIPTION:European Central Bank monetary-policy decision. Focus: policy
+  rates\, balance-sheet guidance\, inflation outlook\, and euro-area grow
+ th.
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260723-ecb-press-conference@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260723T124500Z
+DTEND:20260723T134500Z
+SUMMARY:ECB Press Conference
+DESCRIPTION:ECB President's press conference following the monetary-polic
+ y decision.
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260910-ecb-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260910T121500Z
+DTEND:20260910T124500Z
+SUMMARY:ECB Monetary Policy Decision
+DESCRIPTION:European Central Bank monetary-policy decision. Focus: policy
+  rates\, balance-sheet guidance\, inflation outlook\, and euro-area grow
+ th.
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260910-ecb-press-conference@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260910T124500Z
+DTEND:20260910T134500Z
+SUMMARY:ECB Press Conference
+DESCRIPTION:ECB President's press conference following the monetary-polic
+ y decision.
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-ecb-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261029T121500Z
+DTEND:20261029T124500Z
+SUMMARY:ECB Monetary Policy Decision
+DESCRIPTION:European Central Bank monetary-policy decision. Focus: policy
+  rates\, balance-sheet guidance\, inflation outlook\, and euro-area grow
+ th.
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-ecb-press-conference@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261029T124500Z
+DTEND:20261029T134500Z
+SUMMARY:ECB Press Conference
+DESCRIPTION:ECB President's press conference following the monetary-polic
+ y decision.
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-ecb-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261217T131500Z
+DTEND:20261217T134500Z
+SUMMARY:ECB Monetary Policy Decision
+DESCRIPTION:European Central Bank monetary-policy decision. Focus: policy
+  rates\, balance-sheet guidance\, inflation outlook\, and euro-area grow
+ th.
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-ecb-press-conference@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261217T134500Z
+DTEND:20261217T144500Z
+SUMMARY:ECB Press Conference
+DESCRIPTION:ECB President's press conference following the monetary-polic
+ y decision.
+URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260616-boj-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Bank of Japan Policy Decision — Time Not Fixed
+DESCRIPTION:Final day of the Bank of Japan Monetary Policy Meeting. The s
+ tatement release time is not fixed\; monitor overnight U.S. time.
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260731-boj-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Bank of Japan Policy Decision + Outlook Report — Time Not Fixed
+DESCRIPTION:Final day of the Bank of Japan Monetary Policy Meeting. The s
+ tatement release time is not fixed\; monitor overnight U.S. time. The qu
+ arterly Outlook for Economic Activity and Prices is scheduled.
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260918-boj-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Bank of Japan Policy Decision — Time Not Fixed
+DESCRIPTION:Final day of the Bank of Japan Monetary Policy Meeting. The s
+ tatement release time is not fixed\; monitor overnight U.S. time.
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261030-boj-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Bank of Japan Policy Decision + Outlook Report — Time Not Fixed
+DESCRIPTION:Final day of the Bank of Japan Monetary Policy Meeting. The s
+ tatement release time is not fixed\; monitor overnight U.S. time. The qu
+ arterly Outlook for Economic Activity and Prices is scheduled.
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-boj-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bank of Japan Policy Decision — Time Not Fixed
+DESCRIPTION:Final day of the Bank of Japan Monetary Policy Meeting. The s
+ tatement release time is not fixed\; monitor overnight U.S. time.
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260618-boe-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260618T110000Z
+DTEND:20260618T114500Z
+SUMMARY:Bank of England Rate Decision
+DESCRIPTION:Bank of England Monetary Policy Committee decision\, summary\
+ , and minutes.
+URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260730-boe-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260730T110000Z
+DTEND:20260730T114500Z
+SUMMARY:Bank of England Rate Decision + Monetary Policy Report
+DESCRIPTION:Bank of England Monetary Policy Committee decision\, summary\
+ , and minutes. Includes the Monetary Policy Report.
+URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260917-boe-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260917T110000Z
+DTEND:20260917T114500Z
+SUMMARY:Bank of England Rate Decision
+DESCRIPTION:Bank of England Monetary Policy Committee decision\, summary\
+ , and minutes.
+URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-boe-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261105T120000Z
+DTEND:20261105T124500Z
+SUMMARY:Bank of England Rate Decision + Monetary Policy Report
+DESCRIPTION:Bank of England Monetary Policy Committee decision\, summary\
+ , and minutes. Includes the Monetary Policy Report.
+URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-boe-decision@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261217T120000Z
+DTEND:20261217T124500Z
+SUMMARY:Bank of England Rate Decision
+DESCRIPTION:Bank of England Monetary Policy Committee decision\, summary\
+ , and minutes.
+URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260610-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260610T143000Z
+DTEND:20260610T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260617-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260617T143000Z
+DTEND:20260617T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260624-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260624T143000Z
+DTEND:20260624T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260701-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260701T143000Z
+DTEND:20260701T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260708-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260708T143000Z
+DTEND:20260708T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260715-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260715T143000Z
+DTEND:20260715T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260722-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260722T143000Z
+DTEND:20260722T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260729-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260729T143000Z
+DTEND:20260729T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260805-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260805T143000Z
+DTEND:20260805T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260812-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260812T143000Z
+DTEND:20260812T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260819-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260819T143000Z
+DTEND:20260819T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260826-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260826T143000Z
+DTEND:20260826T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260902-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260902T143000Z
+DTEND:20260902T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260910-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260910T160000Z
+DTEND:20260910T163000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260916-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260916T143000Z
+DTEND:20260916T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260923-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260923T143000Z
+DTEND:20260923T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20260930-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20260930T143000Z
+DTEND:20260930T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261007-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261007T143000Z
+DTEND:20261007T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261015-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261015T160000Z
+DTEND:20261015T163000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261021-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261021T143000Z
+DTEND:20261021T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261028-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261028T143000Z
+DTEND:20261028T150000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261104T153000Z
+DTEND:20261104T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261112-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261112T170000Z
+DTEND:20261112T173000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261118-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261118T153000Z
+DTEND:20261118T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261125-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261125T153000Z
+DTEND:20261125T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261202T153000Z
+DTEND:20261202T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261209T153000Z
+DTEND:20261209T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261216T153000Z
+DTEND:20261216T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261223T153000Z
+DTEND:20261223T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-eia-weekly-petroleum@global-policy-energy
+DTSTAMP:20260608T204901Z
+DTSTART:20261230T153000Z
+DTEND:20261230T160000Z
+SUMMARY:EIA Weekly Petroleum Status Report
+DESCRIPTION:Weekly U.S. petroleum inventories and supply data. Focus: cru
+ de\, gasoline\, distillates\, Cushing stocks\, refinery utilization\, pr
+ oduction\, imports\, and implied demand.
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
